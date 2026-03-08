@@ -1,0 +1,217 @@
+# ============================================================
+# GIT HISTORY TIME TRAVELLER — .gitignore
+# Covers: Python (FastAPI) + React (Vite) + Chrome Extension
+# ============================================================
+
+
+# ── ENVIRONMENT & SECRETS ────────────────────────────────────
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+*.env
+
+# Keep example files
+!.env.example
+
+
+# ── PYTHON / BACKEND ─────────────────────────────────────────
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+nosetests.xml
+
+# mypy / type checkers
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# Logs
+*.log
+pip-log.txt
+pip-delete-this-directory.txt
+
+
+# ── NODE / FRONTEND ──────────────────────────────────────────
+# Dependencies
+node_modules/
+.npm
+.yarn/
+.pnp
+.pnp.js
+yarn-error.log
+npm-debug.log*
+yarn-debug.log*
+lerna-debug.log*
+
+# Build output
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# Vite
+*.local
+
+# TypeScript
+*.tsbuildinfo
+
+# Testing
+coverage/
+.nyc_output/
+
+# Cache
+.eslintcache
+.stylelintcache
+.parcel-cache/
+
+
+# ── CHROME EXTENSION ─────────────────────────────────────────
+# Extension build output (if using a bundler)
+extension/dist/
+extension/build/
+
+# Keep source icons but ignore generated ones
+# extension/icons/  ← keep these
+
+
+# ── OS FILES ─────────────────────────────────────────────────
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+Icon?
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+
+# ── IDE & EDITORS ────────────────────────────────────────────
+# VSCode
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# JetBrains (PyCharm, WebStorm)
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Vim / Neovim
+*.swp
+*.swo
+*~
+Session.vim
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+
+# ── PROJECT SPECIFIC ─────────────────────────────────────────
+# Generated icons (regenerate with generate_icons.py)
+# Uncomment if you want to exclude generated icons:
+# extension/icons/*.png
+
+# Test output
+test-results/
+screenshots/temp/
+*.gif.tmp
+
+# Local analysis cache
+.cache/
+cache/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+
+# Demo recordings (large files — store in releases instead)
+*.mp4
+*.mov
+*.avi
+# Keep GIFs for README demo
+# !demo.gif
+# !screenshots/*.gif
+
+
+# ── OPTIONAL: LARGE REPO TEST DATA ───────────────────────────
+# If you cache API responses locally for testing
+test-data/
+mock-data/raw/
